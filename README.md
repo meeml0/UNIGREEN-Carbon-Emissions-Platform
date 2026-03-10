@@ -283,4 +283,4 @@ MIT License - detaylar için [LICENSE](LICENSE) dosyasına bakın.
 
 ---
 
-**ESG RAG Agent** - Sürdürülebilir gelecek için AI destekli analiz platformu 🌱 
+.**ESG RAG Agent** - Sürdürülebilir gelecek için AI destekli analiz platformu 🌱 
